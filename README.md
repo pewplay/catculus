@@ -2,7 +2,9 @@
 
 ▶ **[Play Catculus on PewPlay](https://www.pewplay.com/catculus/)** — free, in your browser, no download.
 
-Chain neighbouring number tiles to hit the target while sleepy cats hide the values in this free maths puzzle for your browser.
+Chain neighbouring number tiles to hit the target while sleepy cats hide the values in this free, cosy maths puzzle for your browser.
+
+The board sits on a warm rug with the target big beside it, score and lives counted at the top, and Undo / Clear / Peek / Hint / Pounce along the bottom. The red button top-right is fullscreen.
 
 ## How to play
 
@@ -17,6 +19,7 @@ Select a chain of neighbouring tiles whose numbers add up to the target. You can
 | H | Hint (costs one fish treat) |
 | P / Esc | Pause |
 | M | Mute |
+| Red button, top-right | Fullscreen on or off |
 
 ## Run it locally
 
