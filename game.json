@@ -1,1 +1,90 @@
-{"$schema":"https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json","about":"Catculus is a cosy arithmetic puzzle about adding numbers under feline supervision. Each round shows a target, and you build a chain of neighbouring tiles — diagonals count — whose values add up to it. Land the sum exactly for a purrfect bonus and a growing multiplier; pounce too high and the overshoot comes straight off your nine lives.\n\nThe board never sits still: used tiles grow by one, their neighbours shuffle, and after every round the cats hop to new tiles and sit on the numbers. A tile with a cat on it scores triple, if you can remember what is underneath. Every five rounds the cats offer you a treat — warm milk for lives, a feather toy that reveals hidden numbers, a golden bell that doubles your score — and fish treats buy a quick Peek or a golden Hint when you are stuck.\n\nPlay Cosy with no clock at all, Classic with a slowly draining multiplier, or Spicy, where the cats lose patience and every point of overshoot hurts.","added":"2026-09-28","author":"PewPlay","category":"Puzzle","controls":[{"action":"Build a chain of neighbouring tiles","input":"Click / Tap / Drag"},{"action":"Move on the board and add or remove a tile","input":"Arrow keys + Space"},{"action":"Submit your chain","input":"Enter / Pounce button"},{"action":"Undo the last tile","input":"Backspace"},{"action":"Hint (costs one fish treat)","input":"H"},{"action":"Pause","input":"P / Esc"},{"action":"Mute","input":"M"}],"cover":"cover.png","description":"Chain neighbouring number tiles to hit the target while sleepy cats hide the values in this free maths puzzle for your browser.","draft":false,"faq":[{"answer":"Yes, Catculus is completely free and runs in your browser with no download or sign-up.","question":"Is Catculus free to play?"},{"answer":"Yes. Tap or drag across the tiles to build your chain; the board and controls fit portrait and landscape screens.","question":"Can I play Catculus on a phone or tablet?"},{"answer":"You still score, but every point over the target costs lives — up to a cap on Cosy and Classic, with no cap on Spicy — and your multiplier drops.","question":"What happens if my sum is not exact?"},{"answer":"Yes. Every target is built from a real chain of neighbouring tiles, so a purrfect sum is always possible. A Hint will light one up for a fish treat.","question":"Is there always an exact chain?"},{"answer":"Yes, your best score for each difficulty is saved in your browser on this device.","question":"Is my best score saved?"}],"howToPlay":"Select a chain of neighbouring tiles whose numbers add up to the target. You can click, tap, drag across tiles, or use the arrow keys with Space; tap a tile in your chain to undo back to it. When your sum reaches the target, press Pounce. Exact sums raise your multiplier and build a perfect streak; going over scores points but costs lives. Tiles hidden under cats still count and score triple. Spend fish treats on Peek to reveal cat numbers or Hint to light up a perfect chain. The game ends when all nine lives are gone.","orientation":"any","playMode":"SinglePlayer","screenshots":["screenshots/1.png","screenshots/2.png","screenshots/3.png"],"tags":["math","numbers","cats","puzzle","brain","casual"],"tips":["Memorise the number under each cat before it lands: cat tiles score triple.","Build your chain from small tiles first, so you can stop exactly on the target instead of overshooting.","A perfect streak of three earns a fish treat — save treats for Peek when several cats are hiding big numbers.","On Spicy, watch the patience bar: when it empties, the cats take a life and move on.","Warm milk is the pick when lives run low; the golden bell pays best with a high multiplier."],"title":"Catculus"}
+{
+  "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
+  "about": "Catculus is a cosy arithmetic puzzle about adding numbers under feline supervision. Each round shows a target, and you build a chain of neighbouring tiles — diagonals count — whose values add up to it. Land the sum exactly for a purrfect bonus and a growing multiplier; pounce too high and the overshoot comes straight off your nine lives.\n\nThe board never sits still: used tiles grow by one, their neighbours shuffle, and after every round the cats hop to new tiles and sit on the numbers. A tile with a cat on it scores triple, if you can remember what is underneath. Every five rounds the cats offer you a treat — warm milk for lives, a feather toy that reveals hidden numbers, a golden bell that doubles your score — and fish treats buy a quick Peek or a golden Hint when you are stuck.\n\nPlay Cosy with no clock at all, Classic with a slowly draining multiplier, or Spicy, where the cats lose patience and every point of overshoot hurts.\n\nThe board sits on a warm rug with the target big beside it, your score and nine lives counted at the top, and Undo, Clear, Peek, Hint and the big Pounce button along the bottom (down the right side on a landscape phone). The red button top-right switches to fullscreen.",
+  "added": "2026-09-28",
+  "author": "PewPlay",
+  "category": "Puzzle",
+  "controls": [
+    {
+      "action": "Build a chain of neighbouring tiles",
+      "input": "Click / Tap / Drag"
+    },
+    {
+      "action": "Move on the board and add or remove a tile",
+      "input": "Arrow keys + Space"
+    },
+    {
+      "action": "Submit your chain",
+      "input": "Enter / Pounce button"
+    },
+    {
+      "action": "Undo the last tile",
+      "input": "Backspace"
+    },
+    {
+      "action": "Hint (costs one fish treat)",
+      "input": "H"
+    },
+    {
+      "action": "Pause",
+      "input": "P / Esc"
+    },
+    {
+      "action": "Mute",
+      "input": "M"
+    },
+    {
+      "input": "Red button, top-right",
+      "action": "Fullscreen on or off"
+    }
+  ],
+  "cover": "cover.png",
+  "description": "Chain neighbouring number tiles to hit the target while sleepy cats hide the values in this free, cosy maths puzzle for your browser.",
+  "draft": false,
+  "faq": [
+    {
+      "answer": "Yes, Catculus is completely free and runs in your browser with no download or sign-up.",
+      "question": "Is Catculus free to play?"
+    },
+    {
+      "answer": "Yes. Tap or drag across the tiles to build your chain, then press Pounce; the target, board and buttons rearrange for portrait and landscape screens. The red button top-right is fullscreen.",
+      "question": "Can I play Catculus on a phone or tablet?"
+    },
+    {
+      "answer": "You still score, but every point over the target costs lives — up to a cap on Cosy and Classic, with no cap on Spicy — and your multiplier drops.",
+      "question": "What happens if my sum is not exact?"
+    },
+    {
+      "answer": "Yes. Every target is built from a real chain of neighbouring tiles, so a purrfect sum is always possible. A Hint will light one up for a fish treat.",
+      "question": "Is there always an exact chain?"
+    },
+    {
+      "answer": "Yes, your best score for each difficulty is saved in your browser on this device.",
+      "question": "Is my best score saved?"
+    }
+  ],
+  "howToPlay": "Select a chain of neighbouring tiles whose numbers add up to the target. You can click, tap, drag across tiles, or use the arrow keys with Space; tap a tile in your chain to undo back to it. When your sum reaches the target, press Pounce. Exact sums raise your multiplier and build a perfect streak; going over scores points but costs lives. Tiles hidden under cats still count and score triple. Spend fish treats on Peek to reveal cat numbers or Hint to light up a perfect chain. The game ends when all nine lives are gone. On touch, tap or drag straight across the tiles to build the chain.",
+  "orientation": "any",
+  "playMode": "SinglePlayer",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png"
+  ],
+  "tags": [
+    "math",
+    "numbers",
+    "cats",
+    "puzzle",
+    "brain",
+    "casual"
+  ],
+  "tips": [
+    "Memorise the number under each cat before it lands: cat tiles score triple.",
+    "Build your chain from small tiles first, so you can stop exactly on the target instead of overshooting.",
+    "A perfect streak of three earns a fish treat — save treats for Peek when several cats are hiding big numbers.",
+    "On Spicy, watch the patience bar: when it empties, the cats take a life and move on.",
+    "Warm milk is the pick when lives run low; the golden bell pays best with a high multiplier."
+  ],
+  "title": "Catculus"
+}
